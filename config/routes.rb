@@ -12,8 +12,10 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index".
+  
   root 'pages#home' #this points to the application_controller.rb
   get 'about', to: 'pages#about'
+  resources :articles, only: ['show']
 
 
 end
