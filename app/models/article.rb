@@ -1,2 +1,3 @@
-class Article < ApplicationRecord
+class Article < ApplicationRecord # < means inherits from
+    
 end
